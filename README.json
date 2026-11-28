@@ -1509,11 +1509,11 @@
                 "id": 4815490,
                 "language": "Ren'Py",
                 "license": null,
-                "last_commit": "2026-11-27T12:52:01Z",
-                "open_issues": 303,
+                "last_commit": "2026-11-28T09:30:16Z",
+                "open_issues": 305,
                 "owner": "renpy",
                 "repo": "renpy",
-                "stars": 7079,
+                "stars": 7085,
                 "topics": [
                   "game-engine",
                   "python",
@@ -1673,7 +1673,7 @@
                 "open_issues": 19,
                 "owner": "freeCodeCamp",
                 "repo": "LearnToCodeRPG",
-                "stars": 1139,
+                "stars": 1140,
                 "topics": [
                   "game",
                   "learn-to-code",
@@ -1756,7 +1756,7 @@
                 "id": 129648853,
                 "language": "Ren'Py",
                 "license": "MIT",
-                "last_commit": "2026-11-27T03:53:42Z",
+                "last_commit": "2026-11-27T23:59:37Z",
                 "open_issues": 0,
                 "owner": "shawna-p",
                 "repo": "mysterious-messenger",
@@ -2402,7 +2402,7 @@
                     "open_issues": 13,
                     "owner": "CensoredUsername",
                     "repo": "unrpyc",
-                    "stars": 1286,
+                    "stars": 1287,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:10:15.904Z"
@@ -2663,7 +2663,7 @@
                 "language": "Ren'Py",
                 "license": "GPL-3.0",
                 "last_commit": "2025-02-07T20:11:17Z",
-                "open_issues": 53,
+                "open_issues": 55,
                 "owner": "NyashniyVladya",
                 "repo": "Translator3000",
                 "stars": 144,
@@ -2782,7 +2782,7 @@
                     "open_issues": 72,
                     "owner": "MattMcManis",
                     "repo": "Axiom",
-                    "stars": 1716,
+                    "stars": 1715,
                     "topics": [
                       "audio",
                       "converter",
@@ -2836,11 +2836,11 @@
             "id": 21289110,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-17T10:02:01Z",
-            "open_issues": 20,
+            "last_commit": "2026-11-28T10:05:54Z",
+            "open_issues": 17,
             "owner": "vinta",
             "repo": "awesome-python",
-            "stars": 337508,
+            "stars": 337682,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2889,7 +2889,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T18:04:58.461Z",
+    "last_updated": "2026-11-28T16:47:22.218Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome goodies for RenPy visual novel engine. Inspired by the numerous awesome-lists everywhere.",
@@ -2898,7 +2898,7 @@
       "language": null,
       "license": "Unlicense",
       "last_commit": "2026-10-28T16:03:29Z",
-      "open_issues": 5,
+      "open_issues": 6,
       "owner": "methanoliver",
       "repo": "awesome-renpy",
       "stars": 392,
