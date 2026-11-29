@@ -1509,11 +1509,11 @@
                 "id": 4815490,
                 "language": "Ren'Py",
                 "license": null,
-                "last_commit": "2026-11-28T09:30:16Z",
+                "last_commit": "2026-11-29T09:30:22Z",
                 "open_issues": 305,
                 "owner": "renpy",
                 "repo": "renpy",
-                "stars": 7085,
+                "stars": 7088,
                 "topics": [
                   "game-engine",
                   "python",
@@ -1756,7 +1756,7 @@
                 "id": 129648853,
                 "language": "Ren'Py",
                 "license": "MIT",
-                "last_commit": "2026-11-27T23:59:37Z",
+                "last_commit": "2026-11-29T04:07:04Z",
                 "open_issues": 0,
                 "owner": "shawna-p",
                 "repo": "mysterious-messenger",
@@ -2423,7 +2423,7 @@
                     "open_issues": 22,
                     "owner": "Lattyware",
                     "repo": "unrpa",
-                    "stars": 772,
+                    "stars": 773,
                     "topics": [
                       "extraction",
                       "python",
@@ -2782,7 +2782,7 @@
                     "open_issues": 72,
                     "owner": "MattMcManis",
                     "repo": "Axiom",
-                    "stars": 1715,
+                    "stars": 1716,
                     "topics": [
                       "audio",
                       "converter",
@@ -2836,11 +2836,11 @@
             "id": 21289110,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T10:05:54Z",
-            "open_issues": 17,
+            "last_commit": "2026-11-28T23:04:26Z",
+            "open_issues": 19,
             "owner": "vinta",
             "repo": "awesome-python",
-            "stars": 337682,
+            "stars": 337923,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2889,7 +2889,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:47:22.218Z",
+    "last_updated": "2026-11-29T16:53:19.193Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome goodies for RenPy visual novel engine. Inspired by the numerous awesome-lists everywhere.",
@@ -2898,10 +2898,10 @@
       "language": null,
       "license": "Unlicense",
       "last_commit": "2026-10-28T16:03:29Z",
-      "open_issues": 6,
+      "open_issues": 7,
       "owner": "methanoliver",
       "repo": "awesome-renpy",
-      "stars": 392,
+      "stars": 393,
       "topics": [
         "awesome",
         "awesome-list",
