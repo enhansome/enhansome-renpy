@@ -21,7 +21,7 @@
                 "open_issues": 1,
                 "owner": "pamoroso",
                 "repo": "free-python-books",
-                "stars": 5087,
+                "stars": 5089,
                 "topics": [
                   "free-ebooks",
                   "learning-python",
@@ -1509,11 +1509,11 @@
                 "id": 4815490,
                 "language": "Ren'Py",
                 "license": null,
-                "last_commit": "2026-12-01T09:30:22Z",
-                "open_issues": 306,
+                "last_commit": "2026-12-03T09:30:22Z",
+                "open_issues": 305,
                 "owner": "renpy",
                 "repo": "renpy",
-                "stars": 7098,
+                "stars": 7105,
                 "topics": [
                   "game-engine",
                   "python",
@@ -1673,7 +1673,7 @@
                 "open_issues": 19,
                 "owner": "freeCodeCamp",
                 "repo": "LearnToCodeRPG",
-                "stars": 1140,
+                "stars": 1141,
                 "topics": [
                   "game",
                   "learn-to-code",
@@ -1756,7 +1756,7 @@
                 "id": 129648853,
                 "language": "Ren'Py",
                 "license": "MIT",
-                "last_commit": "2026-12-01T23:16:31Z",
+                "last_commit": "2026-12-02T23:38:05Z",
                 "open_issues": 0,
                 "owner": "shawna-p",
                 "repo": "mysterious-messenger",
@@ -2532,34 +2532,6 @@
                     ]
                   },
                   "first_seen": "2026-08-28T20:10:15.904Z"
-                },
-                {
-                  "node_type": "item",
-                  "title": "arpy",
-                  "description": "Golang implementation of an RPA unpacker.",
-                  "children": [],
-                  "repo_info": {
-                    "archived": true,
-                    "description": "Mirror. Not actively maintained here.",
-                    "homepage": null,
-                    "id": 563713276,
-                    "language": "Go",
-                    "license": "MIT",
-                    "last_commit": "2022-12-29T04:17:58Z",
-                    "open_issues": 0,
-                    "owner": "chrsm",
-                    "repo": "arpy",
-                    "stars": 2,
-                    "topics": [
-                      "packer",
-                      "ren-py",
-                      "renpy",
-                      "renpy-applications",
-                      "renpy-archives",
-                      "rpa"
-                    ]
-                  },
-                  "first_seen": "2026-08-28T20:10:15.904Z"
                 }
               ],
               "description": null,
@@ -2840,7 +2812,7 @@
             "open_issues": 22,
             "owner": "vinta",
             "repo": "awesome-python",
-            "stars": 338459,
+            "stars": 338693,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2868,7 +2840,7 @@
             "open_issues": 3,
             "owner": "vanrez-nez",
             "repo": "awesome-glsl",
-            "stars": 1379,
+            "stars": 1380,
             "topics": [
               "computer-graphics",
               "creative-coding",
@@ -2889,7 +2861,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T05:40:25.692Z",
+    "last_updated": "2026-12-03T10:07:02.710Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome goodies for RenPy visual novel engine. Inspired by the numerous awesome-lists everywhere.",
